@@ -1,2 +1,7 @@
-# demo-estudio-juridico-dr-gustavo-cusnier
-Demo web para Estudio Jurídico Dr. Gustavo Cusnier — diseñada por eterlab.
+# Estudio Jurídico Dr. Gustavo Cusnier
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
